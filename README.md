@@ -1,5 +1,7 @@
 # Watercolor Images
 
+![watercolor-images](assets/hero.svg)
+
 Proof that watercolor images are mastered. 10 random watercolor images about 10 completely different topics.
 
 Status: 4 of 10 done, Dec 8, 2026. The 6 remaining topics are listed at the bottom and will be added next.

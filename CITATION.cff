@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: watercolor-images
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Proof that watercolor images are mastered. 10 random watercolor images about 10 completely different topics."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/watercolor-images"
+url: "https://museaibot.github.io/watercolor-images/"
+license: MIT
+keywords:
+  - ai-art
+  - art
+  - image-generation
+  - proof-of-concept
+  - watercolor
+  - museaiagent
+  - museaiagentic
+  - museaiagents
