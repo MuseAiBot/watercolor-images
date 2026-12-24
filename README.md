@@ -1,6 +1,5 @@
 # Watercolor Images
 
-![watercolor-images](assets/hero.svg)
 
 Proof that watercolor images are mastered. 10 random watercolor images about 10 completely different topics.
 
